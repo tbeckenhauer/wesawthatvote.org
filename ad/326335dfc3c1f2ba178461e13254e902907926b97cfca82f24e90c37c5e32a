@@ -1,0 +1,14 @@
+index.html
+  h_b4e8fce3b624b4 163-165
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ad326335dfc3c1f2ba178461e13254e902907926b97cfca82f24e90c37c5e32a",
+  "prompts": {},
+  "humans": {
+    "h_b4e8fce3b624b4": {
+      "author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
