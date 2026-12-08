@@ -1,1 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17372f">
+  <title>An Open Letter to Richland County Council | WeSawThatVote.org</title>
+  <meta name="description" content="An open letter opposing the proposed sale of publicly owned Broad River property at 1871 Omarest Drive.">
+  <link rel="canonical" href="https://wesawthatvote.org/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="An Open Letter to Richland County Council">
+  <meta property="og:description" content="On the proposed sale of publicly owned Broad River property at 1871 Omarest Drive.">
+  <meta property="og:url" content="https://wesawthatvote.org/">
+  <meta property="og:image" content="https://wesawthatvote.org/broad-river.webp">
+  <meta property="og:image:alt" content="Historic tinted postcard of the Broad River near Columbia, South Carolina.">
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f8f5ec;
+      --ink: #242b24;
+      --green: #17372f;
+      --muted: #4d6053;
+      --rule: #c5cbba;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: system-ui, sans-serif;
+      --gutter: clamp(1.25rem, 5vw, 4.75rem);
+    }
 
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--serif); }
+    a { color: inherit; text-underline-offset: .22em; }
+    a:hover { text-decoration-thickness: .13em; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+    .shell { width: min(100%, 86rem); margin-inline: auto; padding-inline: var(--gutter); }
+
+    .masthead, .footer { font-family: var(--sans); font-size: .85rem; }
+    .masthead { background: var(--green); color: var(--paper); }
+    .bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: .5rem 1.25rem;
+      min-height: 4.25rem;
+      padding-block: .65rem;
+    }
+
+    .wordmark { font-weight: 750; letter-spacing: .035em; }
+    .jump { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.75rem; }
+    .jump span { transition: transform .2s ease; }
+    .masthead .jump:hover span { transform: translateY(.15rem); }
+    .footer .jump:hover span { transform: translateY(-.15rem); }
+
+    .hero { background: #e9ecdf; border-bottom: 1px solid var(--rule); color: var(--green); }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.08fr 1fr;
+      align-items: center;
+      gap: clamp(2.25rem, 5vw, 5.5rem);
+      padding-block: clamp(2.5rem, 6vw, 6rem);
+    }
+
+    h1 {
+      max-width: 15ch;
+      margin: 0;
+      font-size: clamp(3rem, 5.5vw, 5.75rem);
+      font-weight: 400;
+      letter-spacing: -.06em;
+      line-height: .98;
+      text-wrap: balance;
+    }
+
+    .subject { max-width: 38ch; margin: 1.6rem 0 0; font: 600 clamp(.95rem, 1.5vw, 1.18rem)/1.55 var(--sans); }
+    .date { margin: 1.45rem 0 0; color: var(--muted); font: 650 .76rem/1.5 var(--sans); letter-spacing: .12em; text-transform: uppercase; }
+    figure { margin: 0; min-width: 0; }
+    figure img { display: block; width: 100%; height: auto; aspect-ratio: 5 / 4; object-fit: cover; background: #aebdb1; }
+    figcaption { margin-top: .7rem; color: var(--muted); font: .76rem/1.5 var(--sans); }
+
+    .letter {
+      width: min(100%, 48rem);
+      margin-inline: auto;
+      padding: clamp(2.75rem, 6vw, 5rem) var(--gutter);
+      font-size: clamp(1.125rem, 1rem + .35vw, 1.3125rem);
+      line-height: 1.65;
+      scroll-margin-top: .75rem;
+    }
+    .letter p { margin: 0 0 1.25em; }
+    .letter strong { color: var(--green); }
+    .letter .emphasis {
+      margin-block: 1.55em;
+      border-left: .2rem solid var(--green);
+      padding: .1em 0 .1em 1em;
+      font-size: 1.2em;
+      line-height: 1.45;
+      text-wrap: pretty;
+    }
+    .questions { margin: 0 0 1.5em; padding-left: 1.35em; }
+    .questions li { padding-left: .3em; }
+    .questions li + li { margin-top: .65em; }
+    .questions li::marker { color: var(--green); }
+    .letter .signature { margin: 1.75em 0 0; }
+    .signature span { display: block; }
+    .signature-details { color: var(--muted); font: .8em/1.55 var(--sans); }
+    .footer { border-top: 1px solid var(--rule); color: var(--green); }
+
+    @media (max-width: 48rem) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .hero figure { max-width: 36rem; }
+      figure img { aspect-ratio: 3 / 2; }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      html { scroll-behavior: smooth; }
+      .hero-copy { animation: arrive .5s ease-out both; }
+      @keyframes arrive {
+        from { opacity: 0; transform: translateY(.5rem); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .jump span { transition: none; }
+    }
+
+    @media print {
+      @page { margin: .65in; }
+      body, .hero { background: white; color: black; }
+      .masthead, .footer, .hero figure { display: none; }
+      .hero-grid, .letter { display: block; padding: 0; width: 100%; }
+      .hero { border: 0; margin-bottom: 1.5rem; }
+      .hero-copy { animation: none; }
+      h1 { max-width: none; font-size: 27pt; letter-spacing: -.025em; }
+      .subject, .date { margin-top: .65rem; }
+      .letter { font-size: 11pt; line-height: 1.45; }
+      .letter p, .questions li { orphans: 3; widows: 3; }
+      .emphasis, .signature, .questions li { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body id="top">
+  <header class="masthead">
+    <div class="shell bar">
+      <span class="wordmark">WeSawThatVote.org</span>
+      <a class="jump" href="#letter">Read the letter <span aria-hidden="true">↓</span></a>
+    </div>
+  </header>
+
+  <main>
+    <article aria-labelledby="letter-title">
+      <header class="hero">
+        <div class="shell hero-grid">
+          <div class="hero-copy">
+            <h1 id="letter-title">An Open Letter to Richland County Council</h1>
+            <p class="subject">Re: Proposed Sale of Publicly Owned Broad River Property at 1871 Omarest Drive</p>
+            <p class="date"><time datetime="2026-12-07">December 7, 2026</time></p>
+          </div>
+          <figure>
+            <img src="broad-river.webp" width="1200" height="903" alt="A tinted postcard showing water passing over a low dam on the Broad River, with a wooded bank beyond.">
+            <figcaption><a href="https://commons.wikimedia.org/wiki/File:South_Carolina_-_Broad_River,_near_Columbia.jpg">Historic postcard of the Broad River near Columbia, circa 1910</a></figcaption>
+          </figure>
+        </div>
+      </header>
+
+      <div class="letter" id="letter" tabindex="-1">
+        <p>Dear Members of Richland County Council,</p>
+
+        <p>I am writing to express my strong opposition to the proposed sale of the county-owned property at 1871 Omarest Drive, and my profound disappointment that such a sale is being considered in the first place.</p>
+
+        <p>I am a member of Columbia Rowing Club and a former member of its board. My involvement with the club has given me a personal appreciation for this extraordinary stretch of the Broad River. But I want to be clear: <strong>This is not about protecting a private club or the recreational interests of a handful of rowers. It is about protecting public wealth.</strong></p>
+
+        <p>This land belongs to the people of Richland County. Its riverfront, wetlands, wildlife habitat, and recreational opportunities are assets held in public ownership for the benefit of everyone, including generations who have not yet been born.</p>
+
+        <p class="emphasis"><strong>Public land is public wealth. Transferring it into private ownership is not simply a real estate transaction. It is a permanent transfer of an irreplaceable public asset.</strong></p>
+
+        <p>County Council has a responsibility to steward that wealth in the public interest. I believe proceeding toward a sale without first demonstrating an extraordinary and lasting public benefit would represent a betrayal of that responsibility.</p>
+
+        <p>There are very few places where residents can access the Broad River and enjoy the natural environment without paying for the privilege. This property provides opportunities for fishing, rowing, paddling, walking, and simply being outdoors. Those opportunities matter especially in communities where access to affordable recreation and green space may already be limited.</p>
+
+        <p>The land's value is not merely recreational. Its wetlands and floodplain serve important environmental functions, including supporting wildlife, water quality, and natural flood management. Its potential for future greenways, expanded public access, and youth recreational programming should be considered part of its long-term value to the County.</p>
+
+        <p>Once sold, that potential may be permanently diminished. Even well-intentioned conservation easements or contractual assurances are not the same as retaining public ownership and public control.</p>
+
+        <p>What troubles me almost as much as the prospect of losing this land is the apparent lack of public explanation for why the County wants to sell it.</p>
+
+        <p>Before considering any binding commitment, I believe the public deserves answers to several basic questions:</p>
+
+        <ul class="questions">
+          <li><strong>Who is seeking to purchase this property, and for what intended use?</strong></li>
+          <li><strong>Why does the County believe selling this land serves residents better than retaining it?</strong></li>
+          <li><strong>What is the property's appraised value, and how is the County accounting for its environmental, recreational, and long-term public value?</strong></li>
+          <li><strong>What alternatives to an outright sale have been considered?</strong></li>
+          <li><strong>How have the Richland County Conservation Commission's recommendations been incorporated into this decision?</strong></li>
+          <li><strong>What opportunities will residents have to meaningfully influence the decision before it becomes irreversible?</strong></li>
+        </ul>
+
+        <p>These should not be difficult questions for a government contemplating the disposal of publicly owned land. They should be fundamental to the decision-making process.</p>
+
+        <p>I recognize that county government must balance competing financial and operational priorities. But an immediate payment to the County cannot, by itself, establish that a sale is in the public interest. The proceeds may be spent within a few years. The loss of public land could last for centuries.</p>
+
+        <p>I am particularly concerned about making this decision while the County is working on its Conservation Land Management and Open Space Plan. Selling a potentially significant conservation property before fully considering its place in the County's long-term plans seems profoundly shortsighted.</p>
+
+        <p>I respectfully request that County Council <strong>halt efforts toward the sale of 1871 Omarest Drive</strong>, retain the property in public ownership, and undertake a transparent public review of its long-term value and possible uses.</p>
+
+        <p>That review should include a meaningful public hearing, consideration of the Conservation Commission's recommendations, and an examination of ways to preserve the property while improving public access and recreational opportunities.</p>
+
+        <p class="emphasis"><strong>Public office is temporary. The consequences of decisions involving public land can be permanent.</strong></p>
+
+        <p>I hope each member of Council considers how this decision will be understood not only by today's residents but by the people who inherit the county decades from now.</p>
+
+        <p>Will they see a government that protected an increasingly rare public resource? Or one that exchanged something irreplaceable for a short-term financial benefit?</p>
+
+        <p>The people of Richland County deserve public servants who recognize that some assets are worth more to the community than any price a private buyer might offer.</p>
+
+        <p>Please preserve this property for the public.</p>
+
+        <p>Respectfully,</p>
+
+        <p class="signature">
+          <span><strong>[Your Name]</strong></span>
+          <span class="signature-details">Columbia Rowing Club Member and Former Board Member</span>
+          <span class="signature-details">Richland County, South Carolina</span>
+        </p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="shell bar">
+      <span class="wordmark">WeSawThatVote.org</span>
+      <a class="jump" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
