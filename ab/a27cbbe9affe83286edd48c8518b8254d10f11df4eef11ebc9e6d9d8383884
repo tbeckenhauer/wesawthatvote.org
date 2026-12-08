@@ -1,0 +1,19 @@
+index.html
+  s_a53f7f52760ab1::t_dcfa510dfea0ec 73,132,163,165,167,169,171,173,175,177,179,181,183-185,188-194,197,199,201,203,205,207,209,211,213,218
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "aba27cbbe9affe83286edd48c8518b8254d10f11df4eef11ebc9e6d9d8383884",
+  "prompts": {},
+  "sessions": {
+    "s_a53f7f52760ab1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2532b-f4af-7750-9912-cf83ac199275",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
